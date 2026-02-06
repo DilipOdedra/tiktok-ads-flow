@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        /* Premium Dark Theme by Default */
+        --background: 240 10% 3.9%;
+        /* Zinc 950 (#09090b) */
+        --foreground: 0 0% 98%;
+        /* Zinc 50 */
+
+        --card: 240 10% 6%;
+        /* Zinc 900+ */
+        --card-foreground: 0 0% 98%;
+
+        --popover: 240 10% 3.9%;
+        --popover-foreground: 0 0% 98%;
+
+        /* TikTok Brand Colors: Cyan & Red/Pink */
+        --primary: 178 90% 55%;
+        /* #25F4EE (Cyan) */
+        --primary-foreground: 240 10% 3.9%;
+
+        --secondary: 240 3.7% 15.9%;
+        /* Zinc 800 */
+        --secondary-foreground: 0 0% 98%;
+
+        --muted: 240 3.7% 15.9%;
+        --muted-foreground: 240 5% 64.9%;
+
+        --accent: 348 99% 58%;
+        /* #FE2C55 (Red/Pink) */
+        --accent-foreground: 0 0% 98%;
+
+        --destructive: 0 62.8% 30.6%;
+        --destructive-foreground: 0 0% 98%;
+
+        --border: 240 3.7% 15.9%;
+        --input: 240 3.7% 15.9%;
+        --ring: 178 90% 55%;
+        /* Ring matches Primary */
+
+        --radius: 0.75rem;
+        /* Larger radius for modern feel */
+
+        /* Chart Colors aligned with neon theme */
+        --chart-1: 178 90% 55%;
+        --chart-2: 348 99% 58%;
+        --chart-3: 30 80% 55%;
+        --chart-4: 280 65% 60%;
+        --chart-5: 340 75% 55%;
+    }
+
+    /* Force dark variables even without .dark class being explicitly toggled, 
+     but keep .dark block for explicit support if needed later */
+    .dark {
+        --background: 240 10% 3.9%;
+        --foreground: 0 0% 98%;
+        --card: 240 10% 6%;
+        --card-foreground: 0 0% 98%;
+        --popover: 240 10% 3.9%;
+        --popover-foreground: 0 0% 98%;
+        --primary: 178 90% 55%;
+        --primary-foreground: 240 10% 3.9%;
+        --secondary: 240 3.7% 15.9%;
+        --secondary-foreground: 0 0% 98%;
+        --muted: 240 3.7% 15.9%;
+        --muted-foreground: 240 5% 64.9%;
+        --accent: 348 99% 58%;
+        --accent-foreground: 0 0% 98%;
+        --destructive: 0 62.8% 30.6%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 240 3.7% 15.9%;
+        --input: 240 3.7% 15.9%;
+        --ring: 178 90% 55%;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+    }
+}
